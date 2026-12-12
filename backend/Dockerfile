@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM node:20-alpine AS builder
+FROM node:25-alpine AS builder
 
 WORKDIR /app
 
@@ -9,7 +9,7 @@ RUN npm ci
 COPY . .
 
 # Stage 2: Production
-FROM node:20-alpine
+FROM node:25-alpine
 
 WORKDIR /app
 
